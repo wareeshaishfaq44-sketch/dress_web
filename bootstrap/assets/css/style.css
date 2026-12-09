@@ -1,0 +1,36 @@
+/* body{
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding:0;
+    background-color: #f8f9fa;
+}
+.header{
+    text-align: center;
+
+}
+.services{
+    margin-top: 50px;
+}
+.services button{
+    margin-right:10px;
+    margin-buttom:10px:
+} */
+.about{
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+.contact{
+ background-color: rgb(255, 255, 255);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    }
+    .contact input{
+        width: 50px;
+        padding:10px;
+        border: #f8f9fa;
+        border-radius: 5px;
+
+    }
